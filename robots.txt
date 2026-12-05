@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sylvanabotelho.omegadevelopment.com.br/sitemap.xml
+Sitemap: https://sylvanapsicologa.omegadevelopment.com.br/sitemap.xml
