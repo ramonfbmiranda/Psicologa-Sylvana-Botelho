@@ -1,92 +1,192 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sylvana Botelho · Psicóloga</title>
-<meta name="description" content="Atendimento psicológico individual para adultos, de forma online.">
+<title>Sylvana Botelho · Psicóloga — Terapia online</title>
+<meta name="description" content="Sylvana Botelho, psicóloga clínica: atendimento online para adultos e casais, com Terapia Cognitivo-Comportamental. Primeira conversa breve e sem custo.">
+<meta name="theme-color" content="#F4F1E8">
+<link rel="canonical" href="https://sylvanabotelho.omegadevelopment.com.br/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Sylvana Botelho · Psicóloga">
+<meta property="og:url" content="https://sylvanabotelho.omegadevelopment.com.br/">
+<meta property="og:title" content="Sylvana Botelho · Psicóloga">
+<meta property="og:description" content="Nem toda dor precisa de pressa para ser entendida. Atendimento psicológico online, com Terapia Cognitivo-Comportamental.">
+<meta property="og:image" content="https://sylvanabotelho.omegadevelopment.com.br/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sylvana Botelho, psicóloga, ao lado da frase: Nem toda dor precisa de pressa para ser entendida.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className = "js";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
 <header class="site-header" id="header">
   <div class="wrap header-inner">
-    <a href="#top" class="brand">Sylvana Botelho <span>· Psicóloga</span></a>
+    <a href="#topo" class="brand">Sylvana Botelho <span class="brand-tag">Psicóloga</span></a>
 
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="Principal">
       <a href="#atendimento">Atendimento</a>
-      <a href="#como-funciona">Como funciona</a>
       <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
       <a href="#duvidas">Dúvidas</a>
-      <a href="#contato" class="nav-cta">Agendar conversa</a>
+      <a href="#contato" class="btn btn-dark nav-cta">Agendar conversa</a>
     </nav>
 
-    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
-<main id="top">
+<main id="conteudo">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-text reveal">
-        <p class="eyebrow">Terapia Cognitiva Comportamental — Atendimento Online</p>
-        <h1>Nem toda dor precisa de pressa <em>para ser entendida.</em></h1>
+  <!-- TOPO -->
+  <section class="hero" id="topo">
+    <div class="wrap">
+      <p class="hero-meta">
+        <span>Psicóloga clínica · Terapia Cognitivo-Comportamental</span>
+        <span><i class="dot" aria-hidden="true"></i>Atendimento online</span>
+      </p>
+
+      <h1 class="hero-title">Nem toda dor <img class="hero-pill" src="img/sylvana-rosto-480.webp" srcset="img/sylvana-rosto-480.webp 480w, img/sylvana-rosto-960.webp 960w" sizes="(min-width: 1000px) 240px, 120px" alt="" width="480" height="219"> precisa de pressa <em>para ser entendida.</em></h1>
+
+      <div class="hero-foot">
         <p class="hero-lead">Um espaço semanal, sigiloso e sem julgamentos, para organizar o que pesa e entender com mais clareza o que você quer para a sua vida.</p>
-        <div class="hero-actions">
-          <a href="#contato" class="btn btn-primary">Agendar primeira sessão</a>
-          <a href="#atendimento" class="btn btn-ghost">Conhecer o atendimento</a>
-        </div>
-      </div>
 
-      <div class="hero-visual reveal" aria-hidden="true">
-        <div class="breathing">
-          <div class="breathing-ring"></div>
-          <div class="breathing-circle" id="breathCircle"></div>
-          <p class="breathing-label" id="breathLabel">Inspire</p>
+        <dl class="hero-stats">
+          <div><dt>Experiência</dt><dd>+15 anos</dd></div>
+          <div><dt>Abordagem</dt><dd>TCC</dd></div>
+        </dl>
+
+        <div class="hero-cta">
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-dark btn-lg">Agendar primeira sessão</a>
+            <a href="#atendimento" class="btn btn-outline btn-lg">Por onde começo?</a>
+          </div>
+          <p class="hero-note">Primeira conversa breve e sem custo · Resposta em até 1 dia útil</p>
         </div>
-        <p class="breathing-caption">Uma pausa de alguns segundos, só pra sentir.</p>
       </div>
     </div>
   </section>
 
-  <!-- ÁREAS DE ATENDIMENTO -->
-  <section class="section" id="atendimento">
-    <div class="wrap">
-      <p class="eyebrow">Áreas de atendimento</p>
-      <h2>Onde a terapia costuma ajudar</h2>
+  <!-- TEMAS (decorativo) -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Ansiedade</span><span class="star">✦</span><span>Autoestima</span><span class="star">✦</span><span>Relacionamentos</span><span class="star">✦</span><span>Luto e perdas</span><span class="star">✦</span><span>Esgotamento</span><span class="star">✦</span><span>Transições de vida</span><span class="star">✦</span>
+      <span>Ansiedade</span><span class="star">✦</span><span>Autoestima</span><span class="star">✦</span><span>Relacionamentos</span><span class="star">✦</span><span>Luto e perdas</span><span class="star">✦</span><span>Esgotamento</span><span class="star">✦</span><span>Transições de vida</span><span class="star">✦</span>
+    </div>
+  </div>
 
-      <div class="grid-cards">
-        <article class="card reveal">
-          <h3>Ansiedade e pensamentos acelerados</h3>
-          <p>Quando a mente parece correr mais rápido que você e o corpo vive em estado de alerta.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Autoestima e autoconhecimento</h3>
-          <p>Entender padrões antigos para tomar decisões que façam sentido pra você — não pra sua história.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Relacionamentos</h3>
-          <p>Vínculos afetivos, familiares e no trabalho: limites, comunicação e repetições que cansam.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Luto e perdas</h3>
-          <p>Elaborar despedidas — de pessoas, fases ou planos — no seu tempo, sem pressa de "seguir em frente".</p>
-        </article>
-        <article class="card reveal">
-          <h3>Estresse e esgotamento</h3>
-          <p>Quando o corpo já avisou antes da mente aceitar que alguma coisa precisa mudar.</p>
-        </article>
-        <article class="card reveal">
-          <h3>Transições de vida</h3>
-          <p>Mudança de cidade, carreira, maternidade/paternidade ou relação: recomeçar com mais clareza.</p>
-        </article>
+  <!-- ÁREAS DE ATENDIMENTO (check-in) -->
+  <section class="section" id="atendimento">
+    <div class="wrap checkin">
+      <div class="checkin-intro reveal">
+        <p class="eyebrow">01 — Áreas de atendimento</p>
+        <h2 class="h2">Como você está chegando <em>hoje?</em></h2>
+        <p class="lead">Escolha o que mais se parece com o seu momento. Não precisa ter certeza nem se encaixar em um tema: é só um ponto de partida.</p>
+
+        <ul class="chips">
+          <li><button type="button" class="chip" aria-pressed="true" aria-controls="area-1">Com a mente acelerada</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" aria-controls="area-2">Me cobrando demais</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" aria-controls="area-3">Com vínculos difíceis</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" aria-controls="area-4">Lidando com uma perda</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" aria-controls="area-5">Sem energia</button></li>
+          <li><button type="button" class="chip" aria-pressed="false" aria-controls="area-6">Num recomeço</button></li>
+        </ul>
+      </div>
+
+      <div class="checkin-card reveal">
+        <div class="checkin-panels" aria-live="polite">
+          <article class="area-panel is-active" id="area-1">
+            <span class="area-num">01 / 06 · Área de atendimento</span>
+            <h3>Ansiedade e pensamentos acelerados</h3>
+            <p>Quando a mente parece correr mais rápido que você e o corpo vive em estado de alerta.</p>
+          </article>
+          <article class="area-panel" id="area-2">
+            <span class="area-num">02 / 06 · Área de atendimento</span>
+            <h3>Autoestima e autoconhecimento</h3>
+            <p>Entender padrões antigos para tomar decisões que façam sentido pra você — não pra sua história.</p>
+          </article>
+          <article class="area-panel" id="area-3">
+            <span class="area-num">03 / 06 · Área de atendimento</span>
+            <h3>Relacionamentos</h3>
+            <p>Vínculos afetivos, familiares e no trabalho: limites, comunicação e repetições que cansam.</p>
+          </article>
+          <article class="area-panel" id="area-4">
+            <span class="area-num">04 / 06 · Área de atendimento</span>
+            <h3>Luto e perdas</h3>
+            <p>Elaborar despedidas — de pessoas, fases ou planos — no seu tempo, sem pressa de "seguir em frente".</p>
+          </article>
+          <article class="area-panel" id="area-5">
+            <span class="area-num">05 / 06 · Área de atendimento</span>
+            <h3>Estresse e esgotamento</h3>
+            <p>Quando o corpo já avisou antes da mente aceitar que alguma coisa precisa mudar.</p>
+          </article>
+          <article class="area-panel" id="area-6">
+            <span class="area-num">06 / 06 · Área de atendimento</span>
+            <h3>Transições de vida</h3>
+            <p>Mudança de cidade, carreira, maternidade/paternidade ou relação: recomeçar com mais clareza.</p>
+          </article>
+        </div>
+
+        <div class="checkin-close">
+          <p class="checkin-quote">Isso tem nome, tem caminho, e você não precisa atravessar sozinho(a).</p>
+          <a href="#contato" class="btn btn-dark">Conversar sobre isso <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAUSA: RESPIRAÇÃO GUIADA -->
+  <section class="pause" aria-labelledby="pausa-titulo">
+    <div class="wrap pause-inner">
+      <div class="pause-text reveal">
+        <p class="eyebrow eyebrow-light">02 — Uma pausa</p>
+        <h2 class="h2" id="pausa-titulo">Antes de decidir qualquer coisa, <em>respire.</em></h2>
+        <p>Acompanhe o círculo por algumas respirações: inspire enquanto ele cresce, solte o ar enquanto ele diminui.</p>
+        <button type="button" class="btn btn-ghost-light" id="breathToggle">Pausar animação</button>
+      </div>
+
+      <div class="breathing" aria-hidden="true">
+        <span class="breathing-ring"></span>
+        <span class="breathing-ring breathing-ring--inner"></span>
+        <span class="breathing-circle" id="breathCircle"></span>
+        <span class="breathing-label" id="breathLabel">Respire no seu tempo</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="wrap about">
+      <figure class="about-photo reveal">
+        <img src="img/sylvana-800.webp" srcset="img/sylvana-400.webp 400w, img/sylvana-800.webp 800w" sizes="(min-width: 1000px) 460px, 90vw" alt="Retrato de Sylvana Botelho, psicóloga, sorrindo" width="800" height="800" loading="lazy">
+        <figcaption class="about-badge">Atendimento individual <strong>online, de onde você estiver</strong></figcaption>
+      </figure>
+
+      <div class="about-text reveal">
+        <p class="eyebrow">03 — Quem vai te ouvir</p>
+        <h2 class="h2">Sylvana Botelho</h2>
+        <blockquote class="about-quote">
+          <p>“Terapia não é sobre ter respostas prontas, mas sobre construir, com calma, <em>um jeito mais gentil de lidar com o que é difícil.</em>”</p>
+        </blockquote>
+        <p>Sou psicóloga clínica e trabalho com adultos em atendimento individual, na modalidade online. Também acompanho casais, com um pacote de sessões pensado para os dois.</p>
+
+        <ul class="about-stats">
+          <li><strong>+15</strong><span>anos de atendimento individual</span></li>
+          <li><strong>TCC</strong><span>pós-graduação em Terapia Cognitivo-Comportamental</span></li>
+          <li><strong>Online</strong><span>sessões por videochamada</span></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -94,212 +194,221 @@
   <!-- COMO FUNCIONA -->
   <section class="section section-alt" id="como-funciona">
     <div class="wrap">
-      <p class="eyebrow">Como funciona</p>
-      <h2>Do primeiro contato à rotina de sessões</h2>
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">04 — Como funciona</p>
+          <h2 class="h2">Do primeiro contato à <em>rotina de sessões</em></h2>
+        </div>
+        <p class="section-aside">Sessões semanais ou quinzenais, por videochamada, sempre no seu ritmo.</p>
+      </div>
 
       <ol class="steps">
         <li class="reveal">
-          <span class="step-index">01</span>
+          <span class="step-num" aria-hidden="true">1</span>
           <div>
             <h3>Primeiro contato</h3>
             <p>Uma conversa breve e sem custo, por WhatsApp ou e-mail, pra entender o que te trouxe até aqui e explicar como funciona o atendimento.</p>
           </div>
         </li>
         <li class="reveal">
-          <span class="step-index">02</span>
+          <span class="step-num" aria-hidden="true">2</span>
           <div>
             <h3>Sessão de acolhimento</h3>
             <p>No primeiro encontro, montamos juntas um panorama da sua história e do que você espera da terapia, sem pressa de chegar a conclusões.</p>
           </div>
         </li>
         <li class="reveal">
-          <span class="step-index">03</span>
+          <span class="step-num" aria-hidden="true">3</span>
           <div>
             <h3>Plano terapêutico</h3>
             <p>A partir disso, alinhamos frequência, abordagem e objetivos possíveis pra esse momento da sua vida.</p>
           </div>
         </li>
         <li class="reveal">
-          <span class="step-index">04</span>
+          <span class="step-num" aria-hidden="true">4</span>
           <div>
             <h3>Acompanhamento contínuo</h3>
-            <p>Sessões semanais ou quinzenais, com revisões periódicas do processo — sempre no seu ritmo, com pacote para casais.</p>
+            <p>Sessões semanais ou quinzenais, com revisões periódicas do processo — sempre no seu ritmo.</p>
           </div>
         </li>
       </ol>
-    </div>
-  </section>
 
-  <!-- SOBRE -->
-  <section class="section" id="sobre">
-    <div class="wrap about-grid">
-      <div class="about-photo reveal" aria-hidden="true">
-        <!-- Troque este bloco por <img src="sua-foto.jpg" alt="Sylvana Botelho"> quando tiver a foto -->
-        <span><img src="https://i.imgur.com/xY1ONqf.png" alt="SB"></span>
-      </div>
-      <div class="about-text reveal">
-        <p class="eyebrow">Sobre mim</p>
-        <h2>Sylvana Botelho</h2>
-        <p>Sou psicóloga clínica e acredito que terapia não é sobre ter respostas prontas, mas sobre construir, com calma, um jeito mais gentil de lidar com o que é difícil. Trabalho com adultos, em atendimento individual,na modalidade online.</p>
-        <ul class="credentials">
-          <li>Psicóloga Online</li>
-          <li>Pós-graduação em Terapia Cognitivo-Comportamental</li>
-          <li>+15 anos de experiência com atendimento individual</li>
-        </ul>
-      </div>
+      <ul class="formats">
+        <li class="format reveal">
+          <h3>Individual online</h3>
+          <p>Por videochamada, de onde você estiver — com mais privacidade.</p>
+        </li>
+        <li class="format reveal">
+          <h3>Casais</h3>
+          <p>Pacote de sessões para o casal, com o mesmo cuidado e sigilo.</p>
+        </li>
+        <li class="format reveal">
+          <h3>Sigilo profissional</h3>
+          <p>Garantido pelo Código de Ética do Conselho Federal de Psicologia.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
   <!-- DEPOIMENTOS -->
-  <section class="section section-alt" id="depoimentos">
+  <section class="section" id="depoimentos" aria-labelledby="relatos-titulo">
     <div class="wrap">
-      <p class="eyebrow">Quem já passou por aqui</p>
-      <h2>Relatos de quem fez terapia</h2>
-
-      <div class="grid-quotes">
-        <blockquote class="quote reveal">
-          <p>“Como psicóloga, posso dizer que a Syl foi a melhor profissional que me atendeu na vida, após anos passando por outras colegas. Atende com a alma, tem muito domínio técnico e mudou a minha vida!”</p>
-          F.V.
-        </blockquote>
-        <blockquote class="quote reveal">
-          <p>“As sessões me ajudaram a organizar pensamentos que eu carregava sem nome havia anos.”</p>
-          R.M.
-        </blockquote>
-        <blockquote class="quote reveal">
-          <p>“Uma profissional maravilhosa e um ser humano incrível!”</p>
-          A.L.
-        </blockquote>
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">05 — Quem já passou por aqui</p>
+          <h2 class="h2" id="relatos-titulo">Relatos de quem fez terapia</h2>
+        </div>
       </div>
-      <p class="quotes-note">Relatos ilustrativos, compartilhados com autorização e adaptados para preservar a identidade de cada paciente.</p>
+
+      <div class="quotes">
+        <figure class="quote quote--featured reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>
+            <p>Como psicóloga, posso dizer que a Syl foi a melhor profissional que me atendeu na vida, após anos passando por outras colegas. Atende com a alma, tem muito domínio técnico e mudou a minha vida!</p>
+          </blockquote>
+          <figcaption>— F.V.</figcaption>
+        </figure>
+
+        <div class="quotes-side">
+          <figure class="quote reveal">
+            <blockquote>
+              <p>“As sessões me ajudaram a organizar pensamentos que eu carregava sem nome havia anos.”</p>
+            </blockquote>
+            <figcaption>— R.M.</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>
+              <p>“Uma profissional maravilhosa e um ser humano incrível!”</p>
+            </blockquote>
+            <figcaption>— A.L.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <p class="note">Relatos ilustrativos, compartilhados com autorização e adaptados para preservar a identidade de cada paciente.</p>
     </div>
   </section>
 
   <!-- DÚVIDAS -->
-  <section class="section" id="duvidas">
-    <div class="wrap">
-      <p class="eyebrow">Dúvidas frequentes</p>
-      <h2>Antes de marcar, tire suas dúvidas</h2>
+  <section class="section section-alt" id="duvidas">
+    <div class="wrap faq">
+      <div class="faq-intro reveal">
+        <p class="eyebrow">06 — Dúvidas frequentes</p>
+        <h2 class="h2">Antes de marcar, tire suas dúvidas</h2>
+        <p>Não achou o que procurava? <a href="#contato" class="link">Mande sua pergunta.</a></p>
+      </div>
 
-      <div class="accordion" id="accordion">
-        <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            Atende por convênio?
-          </button>
-          <div class="accordion-panel">
-            <p>O atendimento é particular, não aceitando planos de saúde.</p>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            As sessões são online, presenciais ou as duas?
-          </button>
-          <div class="accordion-panel">
-            <p>No momento, os encontros são feitos somente de maneira online, com intuito de aumentar a privacidade.</p>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            Quanto tempo dura o processo terapêutico?
-          </button>
-          <div class="accordion-panel">
-            <p>Varia de pessoa pra pessoa. Alguns processos são breves e focados, outros mais longos, isso é revisado com você ao longo do caminho.</p>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            O que é dito na sessão sai da sala?
-          </button>
-          <div class="accordion-panel">
-            <p>Não. O sigilo profissional é a base do trabalho, seguindo o código de ética do Conselho Federal de Psicologia.</p>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-trigger" aria-expanded="false">
-            Preciso saber exatamente o que quero tratar antes de marcar?
-          </button>
-          <div class="accordion-panel">
-            <p>Não. Muita gente chega sem saber nomear o que sente — isso também faz parte do processo.</p>
-          </div>
-        </div>
+      <div class="faq-list">
+        <details name="faq" open>
+          <summary>Atende por convênio? <span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>O atendimento é particular, não aceitando planos de saúde.</p></div>
+        </details>
+        <details name="faq">
+          <summary>As sessões são online, presenciais ou as duas? <span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>No momento, os encontros são feitos somente de maneira online, por videochamada, com o intuito de aumentar a privacidade.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Quanto tempo dura o processo terapêutico? <span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Varia de pessoa pra pessoa. Alguns processos são breves e focados, outros mais longos — e isso é revisado com você ao longo do caminho.</p></div>
+        </details>
+        <details name="faq">
+          <summary>O que é dito na sessão sai da sala? <span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Não. O sigilo profissional é a base do trabalho, seguindo o Código de Ética do Conselho Federal de Psicologia.</p></div>
+        </details>
+        <details name="faq">
+          <summary>Preciso saber exatamente o que quero tratar antes de marcar? <span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-body"><p>Não. Muita gente chega sem saber nomear o que sente — isso também faz parte do processo.</p></div>
+        </details>
       </div>
     </div>
   </section>
 
   <!-- CONTATO -->
-  <section class="section section-contact" id="contato">
-    <div class="wrap contact-grid">
-      <div class="contact-info reveal">
-        <p class="eyebrow">Vamos conversar</p>
-        <h2>Marque uma primeira conversa</h2>
-        <p>Preencha o formulário ou entre em contato direto pelos canais abaixo. Costumo responder em até 1 dia útil.</p>
-        <ul class="info-list">
-          <li><strong>WhatsApp:</strong> (84) 99922-0422</li>
-          <li><strong>E-mail:</strong> sylvanabm@hotmail.com</li>
-          <li><strong>Horários:</strong> Segunda a sexta, das 8h às 19h</li>
-        </ul>
+  <section class="contact" id="contato" aria-labelledby="contato-titulo">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-light">07 — Vamos conversar</p>
+      <h2 class="contact-title" id="contato-titulo">Quando você estiver pronto(a), <em>eu estou aqui.</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>A primeira conversa é breve e sem custo. O jeito mais rápido é pelo WhatsApp; se preferir, deixe uma mensagem no formulário. Respondo em até 1 dia útil.</p>
+          <a href="https://wa.me/5584999220422?text=Ol%C3%A1%2C%20Sylvana!%20Vim%20pelo%20site%20e%20gostaria%20de%20marcar%20uma%20primeira%20conversa." class="btn btn-light btn-lg" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <dl class="contact-list">
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5584999220422" target="_blank" rel="noopener">(84) 99922-0422</a></dd></div>
+            <div><dt>E-mail</dt><dd><a href="mailto:sylvanabm@hotmail.com">sylvanabm@hotmail.com</a></dd></div>
+            <div><dt>Horários</dt><dd>Segunda a sexta, das 8h às 19h</dd></div>
+          </dl>
+        </div>
+
+        <!-- O formulário ainda não tem back-end: ao enviar, ele abre o e-mail
+             da pessoa com a mensagem pronta para a Sylvana (ver script.js). -->
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field field--full">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone (opcional)</label>
+            <input type="tel" id="telefone" name="telefone" autocomplete="tel">
+          </div>
+          <div class="field field--full">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option>Primeira conversa</option>
+              <option>Terapia de casal</option>
+              <option>Dúvida sobre o atendimento</option>
+              <option>Outro assunto</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+          </div>
+
+          <div class="form-foot">
+            <button type="submit" class="btn btn-dark">Enviar mensagem</button>
+            <p class="form-hint">Ao enviar, abrimos o seu e-mail com a mensagem já escrita.</p>
+          </div>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
       </div>
-
-      <form class="contact-form reveal" id="contactForm" novalidate>
-        <div class="form-row">
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" required>
-        </div>
-        <div class="form-row">
-          <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-row">
-          <label for="telefone">Telefone (opcional)</label>
-          <input type="tel" id="telefone" name="telefone">
-        </div>
-        <div class="form-row">
-          <label for="assunto">Assunto</label>
-          <select id="assunto" name="assunto">
-            <option>Primeira conversa</option>
-            <option>Dúvida sobre o atendimento</option>
-            <option>Outro assunto</option>
-          </select>
-        </div>
-        <div class="form-row">
-          <label for="mensagem">Mensagem</label>
-          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-        </div>
-
-        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
-        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
-      </form>
     </div>
   </section>
 
 </main>
 
-<div class="crisis-bar">
-  <p>Em crise ou em risco agora? Ligue para o <strong>CVV — 188</strong> (24h, gratuito) ou procure o pronto-socorro mais próximo.</p>
-</div>
+<aside class="crisis" aria-label="Ajuda em situação de crise">
+  <p>Em crise ou em risco agora? Ligue para o <a href="tel:188"><strong>CVV — 188</strong></a> (24h, gratuito) ou procure o pronto-socorro mais próximo.</p>
+</aside>
 
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div>
-      <a href="#top" class="brand">Sylvana Botelho <span>· Psicóloga</span></a>
-      <p>Natal/RN</p>
-    </div>
-
-    <nav class="footer-nav">
-      <a href="#atendimento">Atendimento</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
-    </nav>
-
-    <div class="footer-social">
-      <!-- troque # pelos links reais -->
-      <a href="https://www.instagram.com/sylvanapsicologa/" aria-label="Instagram">Instagram</a>
-      <a href="https://wa.me/5584999220422" aria-label="WhatsApp">WhatsApp</a>
+  <div class="wrap">
+    <p class="footer-name" aria-hidden="true">Sylvana <em>Botelho</em></p>
+    <div class="footer-bar">
+      <!-- Pendente: incluir o número do CRP aqui (o Código de Ética pede o registro na divulgação dos serviços). -->
+      <span>Psicóloga clínica · Natal/RN</span>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="#atendimento">Atendimento</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+        <a href="https://www.instagram.com/sylvanapsicologa/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/5584999220422" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+      <span>© <span id="year">2026</span> Sylvana Botelho · Desenvolvido por <a href="https://omegadevelopment.com.br/" class="footer-credit" target="_blank" rel="noopener">Omega Tech</a></span>
     </div>
   </div>
-  <p class="footer-copy">© <span id="year"></span> Sylvana Botelho — Psicóloga. Todos os direitos reservados.</p>
-  <p class="footer-copy"><span id="year"></span> Desenvolvido por Ramon Miranda.</p>
 </footer>
+
+<a href="https://wa.me/5584999220422?text=Ol%C3%A1%2C%20Sylvana!%20Vim%20pelo%20site%20e%20gostaria%20de%20marcar%20uma%20primeira%20conversa." class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+</a>
 
 <script src="script.js"></script>
 </body>
