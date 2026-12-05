@@ -8,6 +8,8 @@
 <meta name="theme-color" content="#F4F1E8">
 <link rel="canonical" href="https://sylvanapsicologa.omegadevelopment.com.br/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -23,7 +25,7 @@
 <script>document.documentElement.className = "js";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,14 +34,15 @@
 
 <header class="site-header" id="header">
   <div class="wrap header-inner">
-    <a href="#topo" class="brand">Sylvana Botelho <span class="brand-tag">Psicóloga</span></a>
+    <a href="#topo" class="brand">Sylvana Botelho <span class="brand-tag">· Psicóloga</span></a>
 
     <nav class="nav" id="nav" aria-label="Principal">
       <a href="#atendimento">Atendimento</a>
       <a href="#sobre">Sobre</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#duvidas">Dúvidas</a>
-      <a href="#contato" class="btn btn-dark nav-cta">Agendar conversa</a>
+      <a href="#contato">Contato</a>
+      <a href="#contato" class="btn btn-sage nav-cta">Agendar conversa</a>
     </nav>
 
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
@@ -52,31 +55,38 @@
 
   <!-- TOPO -->
   <section class="hero" id="topo">
-    <div class="wrap">
-      <p class="hero-meta">
-        <span>Psicóloga clínica · Terapia Cognitivo-Comportamental</span>
-        <span><i class="dot" aria-hidden="true"></i>Atendimento online</span>
-      </p>
-
-      <h1 class="hero-title">Nem toda dor <img class="hero-pill" src="img/sylvana-rosto-480.webp" srcset="img/sylvana-rosto-480.webp 480w, img/sylvana-rosto-960.webp 960w" sizes="(min-width: 1000px) 240px, 120px" alt="" width="480" height="219"> precisa de pressa <em>para ser entendida.</em></h1>
-
-      <div class="hero-foot">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Psicóloga clínica · TCC · Atendimento online</p>
+        <h1 class="hero-title">Nem toda dor precisa de pressa <em>para ser entendida.</em></h1>
         <p class="hero-lead">Um espaço semanal, sigiloso e sem julgamentos, para organizar o que pesa e entender com mais clareza o que você quer para a sua vida.</p>
-
-        <dl class="hero-stats">
-          <div><dt>Experiência</dt><dd>+15 anos</dd></div>
-          <div><dt>Abordagem</dt><dd>TCC</dd></div>
-        </dl>
-
-        <div class="hero-cta">
-          <div class="hero-actions">
-            <a href="#contato" class="btn btn-dark btn-lg">Agendar primeira sessão</a>
-            <a href="#atendimento" class="btn btn-outline btn-lg">Por onde começo?</a>
-          </div>
-          <p class="hero-note">Primeira conversa breve e sem custo · Resposta em até 1 dia útil</p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-sage btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            Agendar primeira sessão
+          </a>
+          <a href="#como-funciona" class="btn btn-soft btn-lg">Como funciona</a>
         </div>
+        <p class="hero-note">Primeira conversa breve e sem custo · Resposta em até 1 dia útil</p>
+      </div>
+
+      <div class="hero-visual">
+        <span class="hero-shape" aria-hidden="true"></span>
+        <img class="hero-photo" src="img/sylvana-800.webp" srcset="img/sylvana-400.webp 400w, img/sylvana-800.webp 800w" sizes="(min-width: 900px) 380px, 80vw" alt="Sylvana Botelho, psicóloga, sorrindo" width="800" height="800" fetchpriority="high">
+        <p class="hero-chip"><i class="dot" aria-hidden="true"></i>Atendimento online</p>
+        <p class="hero-badge"><strong>+15 anos</strong> de atendimento individual</p>
       </div>
     </div>
+  </section>
+
+  <!-- CREDENCIAIS -->
+  <section class="wrap" aria-label="Credenciais">
+    <ul class="credentials">
+      <li><strong>Terapia Cognitivo-Comportamental</strong><span>Pós-graduação na abordagem</span></li>
+      <li><strong>Adultos e casais</strong><span>Sessões individuais e pacote para casais</span></li>
+      <li><strong>Atendimento online</strong><span>Por videochamada, de onde você estiver</span></li>
+      <li><strong>Sigilo profissional</strong><span>Garantido pelo Código de Ética</span></li>
+    </ul>
   </section>
 
   <!-- TEMAS (decorativo) -->
@@ -170,7 +180,9 @@
   <section class="section" id="sobre">
     <div class="wrap about">
       <figure class="about-photo reveal">
-        <img src="img/sylvana-800.webp" srcset="img/sylvana-400.webp 400w, img/sylvana-800.webp 800w" sizes="(min-width: 1000px) 460px, 90vw" alt="Retrato de Sylvana Botelho, psicóloga, sorrindo" width="800" height="800" loading="lazy">
+        <div class="about-frame">
+          <img src="img/sylvana-800.webp" srcset="img/sylvana-400.webp 400w, img/sylvana-800.webp 800w" sizes="(min-width: 1000px) 460px, 90vw" alt="Retrato de Sylvana Botelho, psicóloga, sorrindo" width="800" height="800" loading="lazy">
+        </div>
         <figcaption class="about-badge">Atendimento individual <strong>online, de onde você estiver</strong></figcaption>
       </figure>
 
