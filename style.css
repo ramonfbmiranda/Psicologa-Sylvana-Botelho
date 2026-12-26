@@ -575,40 +575,6 @@ input:focus-visible, textarea:focus-visible, select:focus-visible{
 .format h3{font-size:1.25rem;font-weight:500;margin-bottom:.35rem;}
 .format p{font-size:.9375rem;line-height:1.55;color:var(--ink-soft);}
 
-/* ====== DEPOIMENTOS ====== */
-.quotes{display:grid;grid-template-columns:1.6fr 1fr;gap:1.1rem;}
-.quotes-side{display:flex;flex-direction:column;gap:1.1rem;}
-.quote{
-  display:flex;
-  flex:1;
-  flex-direction:column;
-  justify-content:space-between;
-  gap:1.5rem;
-  padding:clamp(1.75rem, 3vw, 2.25rem);
-  border-radius:26px;
-  border:1px solid var(--line);
-  background:var(--surface);
-}
-.quote blockquote p{font-family:var(--font-display);font-size:1.25rem;line-height:1.45;}
-.quote figcaption{font-size:.875rem;font-weight:600;color:var(--ink-soft);}
-.quote--featured{
-  justify-content:flex-start;
-  padding:clamp(2rem, 4vw, 3rem);
-  border:0;
-  background:var(--sage-dark);
-  color:var(--white);
-}
-.quote--featured blockquote p{font-size:clamp(1.4rem, 2.3vw, 1.75rem);line-height:1.4;}
-.quote--featured figcaption{margin-top:auto;font-size:.9375rem;color:var(--on-dark-soft);}
-.quote-mark{
-  font-family:var(--font-display);
-  font-size:6.5rem;
-  line-height:.6;
-  height:2.6rem;
-  color:var(--honey-light);
-}
-.note{margin-top:1.5rem;font-size:.8125rem;color:var(--ink-soft);}
-
 /* ====== DÚVIDAS ====== */
 .faq{display:flex;flex-wrap:wrap;gap:2.5rem 5.5rem;}
 .faq-intro{flex:1 1 320px;min-width:0;}
@@ -847,8 +813,6 @@ input:focus-visible, textarea:focus-visible, select:focus-visible{
   .steps li{flex-direction:row;align-items:flex-start;gap:1.25rem;}
   .step-num{flex:0 0 56px;}
   .steps h3{font-size:1.4rem;margin:.75rem 0 .4rem;}
-
-  .quotes{grid-template-columns:1fr;}
 }
 
 @media (max-width:640px){
